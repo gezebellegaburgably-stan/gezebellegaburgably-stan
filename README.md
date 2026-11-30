@@ -1,23 +1,23 @@
 ## 
 <br><br>
 <p align="center">
-jelly<img width="25" height="" alt="image" src="https://github.com/user-attachments/assets/96e58643-20be-4a9a-bff5-076a7ff4f51d" />
+<b>jelly ou luke</b><img width="25" height="" alt="image" src="https://github.com/user-attachments/assets/96e58643-20be-4a9a-bff5-076a7ff4f51d" />
 </p>
 
 <p align="center">
-he / they
+<ins>he</ins> / <ins>they</ins>
 </p>
 
 <p align="center">
-minor
+<i>minor</i>
 </p>
 
 <p align="center">
-pupgendr ♡ftm
+pupgendr ♡<i>ftm</i>
 </p>
 
 <p align="center">
-mentally ill  ⸝⸝  aiwec
+<ins>mentally ill</ins>  ⸝⸝  <i>aiwec</i>
 </p>
 
 <p align="center">
