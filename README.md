@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<ins>he</ins> / <ins>they</ins>
+<ins>he</ins> / <ins>they</ins>
 </p>
 
 <p align="center">
