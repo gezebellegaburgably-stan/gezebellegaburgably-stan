@@ -17,7 +17,7 @@ pupgendr ♡<i>ftm</i>
 </p>
 
 <p align="center">
-<ins>mentally ill</ins>  ⸝⸝  <i>aiwec</i>
+<ins>mentally unwell</ins>  ⸝⸝  <i>aiwec</i>
 </p>
 
 <p align="center">
